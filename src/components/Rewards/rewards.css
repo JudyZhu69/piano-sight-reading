@@ -1,0 +1,61 @@
+.star-burst {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  pointer-events: none;
+  z-index: 100;
+}
+
+.star-particle {
+  position: absolute;
+  font-size: 24px;
+  animation: starFly 0.6s ease-out forwards;
+  animation-delay: var(--delay);
+}
+
+@keyframes starFly {
+  0% {
+    transform: translate(-50%, -50%) rotate(var(--angle)) translateY(0) scale(0.5);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(var(--angle)) translateY(-80px) scale(1.2);
+    opacity: 0;
+  }
+}
+
+.streak-banner {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(135deg, #FFD700, #FFA500);
+  color: white;
+  font-size: 28px;
+  font-weight: 900;
+  padding: 16px 32px;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(255, 165, 0, 0.4);
+  z-index: 200;
+  animation: bannerSlideIn 0.3s ease-out, bannerFadeOut 0.3s 1.2s ease-in forwards;
+  text-align: center;
+  white-space: nowrap;
+}
+
+@keyframes bannerSlideIn {
+  0% {
+    transform: translate(-50%, -50%) scale(0.5);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes bannerFadeOut {
+  to {
+    transform: translate(-50%, -50%) scale(1.1);
+    opacity: 0;
+  }
+}

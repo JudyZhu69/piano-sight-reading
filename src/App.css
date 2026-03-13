@@ -1,0 +1,9 @@
+.app-container {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  height: 100dvh;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #F0F8FF 0%, #E8F4FD 50%, #FFF5EE 100%);
+}

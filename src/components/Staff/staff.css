@@ -1,0 +1,32 @@
+.staff-svg {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.clef-symbol {
+  font-family: 'Noto Music', 'Segoe UI Symbol', 'Apple Symbols', serif;
+  fill: #333;
+  user-select: none;
+}
+
+.note-group {
+  transition: opacity 0.2s;
+}
+
+.note-appear {
+  animation: notePopIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes notePopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

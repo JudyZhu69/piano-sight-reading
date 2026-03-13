@@ -1,0 +1,247 @@
+.home-screen {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 20px 16px;
+  gap: 16px;
+}
+
+.home-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.home-title {
+  font-size: 28px;
+  font-weight: 900;
+  color: #333;
+  margin: 0;
+  cursor: default;
+  user-select: none;
+}
+
+.home-stars {
+  font-size: 22px;
+  font-weight: 700;
+  color: #FFD700;
+  background: rgba(255, 215, 0, 0.15);
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+.session-time {
+  text-align: center;
+  font-size: 14px;
+  color: #999;
+}
+
+.clef-selector {
+  display: flex;
+  gap: 8px;
+}
+
+.clef-btn {
+  flex: 1;
+  background: #f0f0f0;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 10px 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.clef-btn.active {
+  background: #E8F4FD;
+  border-color: #45B7D1;
+  color: #333;
+}
+
+.mode-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+  justify-content: center;
+}
+
+.mode-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 24px 16px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  color: white;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.15);
+  transition: transform 0.1s;
+}
+
+.mode-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.15);
+}
+
+.practice-btn {
+  background: linear-gradient(135deg, #4ECDC4, #45B7D1);
+}
+
+.challenge-btn {
+  background: linear-gradient(135deg, #FF6B6B, #FFA07A);
+}
+
+.mode-icon {
+  font-size: 36px;
+}
+
+.mode-label {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.mode-desc {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.best-scores {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  padding: 12px 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.best-scores h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: #666;
+}
+
+.score-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 15px;
+  color: #555;
+}
+
+.score-value {
+  font-weight: 800;
+  color: #333;
+}
+
+/* Parent settings modal */
+.parent-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 500;
+}
+
+.parent-modal {
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  width: 85%;
+  max-width: 320px;
+  text-align: center;
+}
+
+.parent-modal h3 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.parent-modal p {
+  margin: 0 0 12px;
+  color: #666;
+}
+
+.limit-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.limit-btn {
+  background: #f0f0f0;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 8px 16px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.limit-btn.active {
+  background: #E8F4FD;
+  border-color: #45B7D1;
+}
+
+.close-settings-btn {
+  background: #45B7D1;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 10px 32px;
+  cursor: pointer;
+}
+
+/* Session expired overlay */
+.expired-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.expired-modal {
+  background: white;
+  border-radius: 24px;
+  padding: 32px 24px;
+  width: 85%;
+  max-width: 320px;
+  text-align: center;
+}
+
+.expired-modal h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+.expired-emoji {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.expired-modal p {
+  color: #666;
+  margin: 0 0 20px;
+  font-size: 16px;
+}
+
+.expired-ok-btn {
+  background: #4ECDC4;
+  border: none;
+  border-radius: 16px;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 12px 40px;
+  cursor: pointer;
+}

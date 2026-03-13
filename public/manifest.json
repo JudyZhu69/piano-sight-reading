@@ -1,0 +1,17 @@
+{
+  "name": "Piano Sight Reading",
+  "short_name": "Piano Notes",
+  "description": "Practice reading piano notes!",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#E8F4FD",
+  "background_color": "#E8F4FD",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
